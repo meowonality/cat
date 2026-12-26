@@ -198,6 +198,7 @@
     }
   }
 </style>
+</head>
   
 <body>
 
@@ -670,6 +671,10 @@ document.addEventListener("DOMContentLoaded", () => {
         }
       }
     });
+
+    window.addEventListener("pageshow", (e) => {
+  if (e.persisted) document.querySelector("main").style.opacity = "1";
+});
     </script>
 
     <script src="lightbox.js"></script>
