@@ -9,7 +9,7 @@
     #zoom.show { background: rgba(0,0,0,.7); } /* last number: 0 = clear, 1 = solid */
     #zoom img { position: absolute; margin: 0; max-width: none; max-height: none;
                 transition: transform .25s ease; transform-origin: top left; }
-    a[href*="images/"] img { cursor: zoom-in; }
+    .art-card a img { cursor: zoom-in; }
     @media (prefers-reduced-motion: reduce) { #zoom, #zoom img { transition: none; } }
   `;
   document.head.appendChild(style);
@@ -70,7 +70,7 @@
   }
 
   document.addEventListener("click", (e) => {
-    const link = e.target.closest('a[href*="images/"]');
+    const link = e.target.closest(".art-card a");
     const img = link && link.querySelector("img");
     if (!img || e.ctrlKey || e.metaKey || e.shiftKey) return;
     e.preventDefault();
