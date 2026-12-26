@@ -1,7 +1,7 @@
 // Tilted, softly blurred, moving "meowo" background
 (() => {
   const TEXT = "meowo ";   // the word that repeats
-  const BLUR = "25px";      // bigger = blurrier
+  const BLUR = "15px";      // bigger = blurrier
   const SPEED = 500;        // seconds per loop, bigger = slower
   const TILT = "-6deg";    // same slant as your design
 
