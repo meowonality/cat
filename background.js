@@ -28,7 +28,7 @@
   for (let i = 0; i < rows; i++) {
     const row = document.createElement("div");
     row.textContent = line + line; // doubled so the loop has no jump
-    row.style.animationDelay = -(i * 7 % SPEED) + "s"; // stagger the rows
+    row.style.animationDelay = -((Date.now() / 1000 + i * 7) % SPEED) + "s"; // continues across pages
     bg.appendChild(row);
   }
   document.body.appendChild(bg);
