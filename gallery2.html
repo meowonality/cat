@@ -274,8 +274,8 @@ document.addEventListener("DOMContentLoaded", () => {
     main.style.opacity = "1";
   }, 50); // tiny delay so browser registers the initial state
 
-  // Step 2: Fade out when navigating
-  document.querySelectorAll("nav a").forEach(link => {
+  // Step 2: Fade out when navigating (nav links + OC buttons)
+  document.querySelectorAll("nav a, .oc-selection a").forEach(link => {
     link.addEventListener("click", event => {
       const targetUrl = link.getAttribute("href");
       if (targetUrl && targetUrl !== window.location.pathname.split('/').pop()) {
